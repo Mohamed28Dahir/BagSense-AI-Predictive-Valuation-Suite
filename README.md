@@ -2,7 +2,7 @@
 
 > **An Enterprise-Grade Machine Learning Solution for Intelligent Bag Price Estimation.**
 
-## 📖 Project Overview
+## Project Overview
 
 **BagSense AI** is a state-of-the-art predictive analytics platform designed to bring transparency and precision to the student bag market. By leveraging advanced regression algorithms and an extensive dataset of material qualities, brand equity, and ergonomic features, BagSense AI provides instantaneous, data-driven market valuations. This system serves as a bridge between complex machine learning and practical, everyday utility for students and retailers alike.
 
