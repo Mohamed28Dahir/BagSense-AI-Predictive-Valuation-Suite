@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚠️ Important - Keep Flask API Running</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 700px;
+            width: 100%;
+        }
+
+        .warning-icon {
+            font-size: 3.5rem;
+            color: #f5576c;
+        }
+
+        .code-box {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+        }
+
+        .step-box {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #f5576c;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="info-card">
+        <div class="text-center mb-4">
+            <i class="bi bi-exclamation-triangle-fill warning-icon"></i>
+            <h2 class="mt-3 fw-bold">Important: Flask API Must Be Running</h2>
+        </div>
+
+        <div class="alert alert-warning">
+            <i class="bi bi-info-circle me-2"></i>
+            <strong>For predictions to work, the Flask API must be running!</strong>
+        </div>
+
+        <h5 class="fw-bold mt-4 mb-3">How to Start the Flask API:</h5>
+
+        <div class="step-box">
+            <strong>Step 1:</strong> Open PowerShell or Command Prompt
+        </div>
+
+        <div class="step-box">
+            <strong>Step 2:</strong> Navigate to the project directory
+            <div class="code-box mt-2">
+                cd c:\xampp\htdocs\B
+            </div>
+        </div>
+
+        <div class="step-box">
+            <strong>Step 3:</strong> Run the Flask API
+            <div class="code-box mt-2">
+                python app.py
+            </div>
+        </div>
+
+        <div class="step-box">
+            <strong>Step 4:</strong> You should see:
+            <div class="code-box mt-2 small">
+                * Running on http://127.0.0.1:5000
+            </div>
+        </div>
+
+        <div class="alert alert-info mt-4">
+            <i class="bi bi-lightbulb me-2"></i>
+            <strong>Tip:</strong> Keep the terminal window open while using the system. If you close it, predictions
+            will stop working.
+        </div>
+
+        <h5 class="fw-bold mt-4 mb-3">When Do You Need to Restart It?</h5>
+        <ul class="text-muted">
+            <li>After restarting your computer</li>
+            <li>If you close the terminal/PowerShell window</li>
+            <li>If you see "API Error: Model file missing on server"</li>
+        </ul>
+
+        <div class="d-grid gap-2 mt-4">
+            <a href="index.html" class="btn btn-primary btn-lg">
+                <i class="bi bi-house-fill me-2"></i>Back to Home
+            </a>
+        </div>
+
+        <hr class="my-4">
+
+        <div class="text-center">
+            <small class="text-muted">
+                <i class="bi bi-check-circle me-1"></i>
+                Flask API is currently running on port 5000
+            </small>
+        </div>
+    </div>
+</body>
+
+</html>

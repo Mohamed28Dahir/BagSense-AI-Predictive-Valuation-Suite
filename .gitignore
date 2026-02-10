@@ -1,0 +1,37 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.txt
+*.log
+!requirements.txt
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+diagnostic_log.txt
+flask_log*.txt
+v2_log.txt
+v3_log.txt
+diagnostic_log.txt
+app_diagnostic.py
+app_v2.py
+app_v3.py
+test_crash.py
+test_model_load.py
+test_payload.json
+login_test.html
+
+# Database exports
+!Bag_Price_ml_system.sql
